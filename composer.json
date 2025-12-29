@@ -1,0 +1,52 @@
+{
+    "name": "perfect/geo-china",
+    "description": "中国境内经纬度转换(WGS84/GCJ-02/BD-09/CGCS2000)。",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Docker",
+            "email": "2233466866@qq.com"
+        }
+    ],
+    "require": {
+        "php": ">=5.6.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ChinaCoordinate\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ChinaCoordinate\\Tests\\": "tests/"
+        }
+    },
+    "keywords": [
+        "coordinate",
+        "transform",
+        "china",
+        "wgs84",
+        "gcj02",
+        "bd09",
+        "cgcs2000",
+        "gps",
+        "baidu",
+        "gaode",
+        "tencent"
+    ],
+    "suggest": {
+        "geoip2/geoip2": "For IP to coordinate conversion",
+        "mjaschen/phpgeo": "For geographic calculations"
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test-coverage": "phpunit --coverage-html coverage"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
+

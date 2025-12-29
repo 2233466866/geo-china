@@ -1,0 +1,9 @@
+/vendor/
+/.idea/
+.phpunit.result.cache
+.phpunit.cache/
+coverage/
+composer.lock
+.DS_Store
+Thumbs.db
+
