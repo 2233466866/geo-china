@@ -212,7 +212,7 @@ class Coordinate
         
         return [
             'lat' => $z * sin($theta) + 0.006,
-            'lng' => $z * cos($theta) + 0.0065
+            'lng' => $z * cos($theta) + 0.0065,
         ];
     }
     
@@ -228,7 +228,7 @@ class Coordinate
         
         return [
             'lat' => $z * sin($theta),
-            'lng' => $z * cos($theta)
+            'lng' => $z * cos($theta),
         ];
     }
     
